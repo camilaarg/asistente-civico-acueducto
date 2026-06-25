@@ -180,5 +180,5 @@ asistente-civico-acueducto/
 ├── app/
 │   └── main.py                 # FastAPI: /chat y /webhook/twilio
 ├── tests/                      # pytest
-└── docs/                       # textos académicos y tablas para el TFM
+
 ```
