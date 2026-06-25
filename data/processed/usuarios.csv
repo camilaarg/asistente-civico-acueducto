@@ -1,0 +1,57 @@
+usuario_id,contrato_id,nombre_usuario,clase_servicio,tipo_usuario,estrato
+U00001,C18032585,Usuario Demo 0001,ESTRATO 1,residencial,1
+U00002,C79656043,Usuario Demo 0002,ESTRATO 1,residencial,1
+U00003,C49499059,Usuario Demo 0003,ESTRATO 1,residencial,1
+U00004,C48971370,Usuario Demo 0004,ESTRATO 1,residencial,1
+U00005,C87273811,Usuario Demo 0005,ESTRATO 1,residencial,1
+U00006,C17735107,Usuario Demo 0006,ESTRATO 1,residencial,1
+U00007,C72763121,Usuario Demo 0007,ESTRATO 1,residencial,1
+U00008,C18475961,Usuario Demo 0008,ESTRATO 1,residencial,1
+U00009,C57383107,Usuario Demo 0009,ESTRATO 2,residencial,2
+U00010,C97806010,Usuario Demo 0010,ESTRATO 2,residencial,2
+U00011,C76217712,Usuario Demo 0011,ESTRATO 2,residencial,2
+U00012,C78502572,Usuario Demo 0012,ESTRATO 2,residencial,2
+U00013,C74572954,Usuario Demo 0013,ESTRATO 2,residencial,2
+U00014,C80745786,Usuario Demo 0014,ESTRATO 2,residencial,2
+U00015,C56190391,Usuario Demo 0015,ESTRATO 2,residencial,2
+U00016,C21530226,Usuario Demo 0016,ESTRATO 2,residencial,2
+U00017,C85577339,Usuario Demo 0017,ESTRATO 3,residencial,3
+U00018,C50534733,Usuario Demo 0018,ESTRATO 3,residencial,3
+U00019,C55031671,Usuario Demo 0019,ESTRATO 3,residencial,3
+U00020,C43371821,Usuario Demo 0020,ESTRATO 3,residencial,3
+U00021,C26429467,Usuario Demo 0021,ESTRATO 3,residencial,3
+U00022,C93408848,Usuario Demo 0022,ESTRATO 3,residencial,3
+U00023,C80341070,Usuario Demo 0023,ESTRATO 3,residencial,3
+U00024,C67947860,Usuario Demo 0024,ESTRATO 3,residencial,3
+U00025,C46217292,Usuario Demo 0025,ESTRATO 4,residencial,4
+U00026,C84048544,Usuario Demo 0026,ESTRATO 4,residencial,4
+U00027,C59088620,Usuario Demo 0027,ESTRATO 4,residencial,4
+U00028,C49907277,Usuario Demo 0028,ESTRATO 4,residencial,4
+U00029,C50541359,Usuario Demo 0029,ESTRATO 4,residencial,4
+U00030,C30451484,Usuario Demo 0030,ESTRATO 4,residencial,4
+U00031,C18292232,Usuario Demo 0031,ESTRATO 4,residencial,4
+U00032,C59912630,Usuario Demo 0032,ESTRATO 4,residencial,4
+U00033,C15743552,Usuario Demo 0033,ESTRATO 5,residencial,5
+U00034,C87246215,Usuario Demo 0034,ESTRATO 5,residencial,5
+U00035,C84486804,Usuario Demo 0035,ESTRATO 5,residencial,5
+U00036,C34908372,Usuario Demo 0036,ESTRATO 5,residencial,5
+U00037,C66849795,Usuario Demo 0037,ESTRATO 5,residencial,5
+U00038,C24870616,Usuario Demo 0038,ESTRATO 5,residencial,5
+U00039,C78227895,Usuario Demo 0039,ESTRATO 5,residencial,5
+U00040,C73047066,Usuario Demo 0040,ESTRATO 5,residencial,5
+U00041,C41907336,Usuario Demo 0041,ESTRATO 6,residencial,6
+U00042,C16112800,Usuario Demo 0042,ESTRATO 6,residencial,6
+U00043,C97362821,Usuario Demo 0043,ESTRATO 6,residencial,6
+U00044,C50111873,Usuario Demo 0044,ESTRATO 6,residencial,6
+U00045,C90380900,Usuario Demo 0045,ESTRATO 6,residencial,6
+U00046,C71012710,Usuario Demo 0046,ESTRATO 6,residencial,6
+U00047,C80054513,Usuario Demo 0047,ESTRATO 6,residencial,6
+U00048,C78390948,Usuario Demo 0048,ESTRATO 6,residencial,6
+U00049,C27517483,Usuario Demo 0049,COMERCIAL,comercial,
+U00050,C42751542,Usuario Demo 0050,COMERCIAL,comercial,
+U00051,C52004889,Usuario Demo 0051,COMERCIAL,comercial,
+U00052,C54801238,Usuario Demo 0052,COMERCIAL,comercial,
+U00053,C13942338,Usuario Demo 0053,COMERCIAL,comercial,
+U00054,C59191254,Usuario Demo 0054,COMERCIAL,comercial,
+U00055,C23886054,Usuario Demo 0055,COMERCIAL,comercial,
+U00056,C76903830,Usuario Demo 0056,COMERCIAL,comercial,

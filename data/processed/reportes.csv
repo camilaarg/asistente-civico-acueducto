@@ -1,0 +1,7 @@
+reporte_falla_id,usuario_id,tipo_reporte,estado_reporte,fecha_reporte,descripcion
+R00001,U00001,fuga_via_publica,resuelto,2021-12-10,Reporte semilla generado para el piloto.
+R00002,U00006,fuga_via_publica,en_gestion,2021-12-10,Reporte semilla generado para el piloto.
+R00003,U00034,baja_presion,registrado,2021-12-10,Reporte semilla generado para el piloto.
+R00004,U00014,fuga_via_publica,resuelto,2021-12-10,Reporte semilla generado para el piloto.
+R00005,U00020,sin_servicio,resuelto,2021-12-10,Reporte semilla generado para el piloto.
+R00006,U00051,fuga_via_publica,en_gestion,2021-12-10,Reporte semilla generado para el piloto.
