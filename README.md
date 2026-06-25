@@ -1,7 +1,7 @@
 # Asistente Cívico con IA para la gestión de servicios públicos municipales (acueducto)
 
-Prototipo funcional (piloto experimental) del Trabajo Fin de Máster — UNIR,
-Máster Universitario en Transformación Digital a través de Tecnologías Disruptivas.
+Prototipo funcional (piloto experimental) del Trabajo Fin de Máster
+Máster Universitario en Transformación Digital a través de Tecnologías Disruptivas, UNIR.
 
 **Autora:** Camila Alejandra Rodríguez Garzón
 **Director:** David Escuin Finol
